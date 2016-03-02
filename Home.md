@@ -4,7 +4,7 @@
 * Python >= 2.7, with modules:
   * numpy
   * scipy
-  * h5py
+  * h5py (for EM images), tifffile (for flywing data)
   * matplotlib
 * C++ support
 
