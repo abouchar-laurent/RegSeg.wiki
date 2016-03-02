@@ -18,7 +18,7 @@
 * Run the python example in the main folder:
   * `cd ../..`
   * `CUBE_EDGE_SIZE=32`
-  * `python ./example.py /path/to/the/cube.h5 /path/where/to/dump/some/temp/files $CUBE_EDGE_SIZE`
+  * `python ./example.py /path/to/the/cube.h5 /any/folder/for/temp/files $CUBE_EDGE_SIZE`
 
 ## Usage ##
 All functions are contained in the `surface_reconstruction.py` module.
