@@ -21,4 +21,6 @@
   * `python ./example.py /path/to/the/cube.h5 /any/folder/for/temp/files $CUBE_EDGE_SIZE`
 
 ## Usage ##
-All functions are contained in the `surface_reconstruction.py` module.
+All functions are contained in the `surface_reconstruction.py` module, `example.py` shows how to use them.
+* `surface_reconstruction.reconstruct_surface` takes a ndarray representing the predicted distance as input and outputs another ndarray representing the result.
+* `surface_reconstruction.score` takes an estimated image and the ground truth and outputs one of several scores.
