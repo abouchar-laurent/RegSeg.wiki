@@ -1,4 +1,4 @@
-# Constrained Distance Map #
+# RegSeg #
 ## Installation ##
 ### Requirements ###
 * Python >= 2.7, with modules:
@@ -11,7 +11,7 @@
 ### Installation ###
 * Download folder
 * Compile the C code in ./src/cpp using the Makefile:
-  * `cd /your/path/to/consistent-distance-map/src/cpp/maxflow`
+  * `cd /your/path/to/consistent-distance-map/src/cpp/`
   * `make`
 
 ### Testing ###
